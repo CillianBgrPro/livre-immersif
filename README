@@ -1,0 +1,11 @@
+Voici mon livre immersif réalisé en HTML, CSS et PHP.
+
+
+- L'histoire a été entièrement rédigée par ChatGPT avec le prompt ci-joint :
+« Crée-moi une histoire fantastique dans laquelle je suis le héros et chaque choix influence l'intrigue (par exemple : aller tout droit, aller à gauche, etc.). »
+
+- J'ai utilisé des URLs avec des paramètres GET pour relier les choix.
+
+- j'ai ajouter un formulaire au début de l'histoire afin d'entrer un pseudo pour renforcer l'immersion de l'utilisateur
+
+- pour le Index.php j'ai utiliser Claude Code, pour m'aider à créer l'algorythme qui me permet de garder le pseudo saisit par le joueur sur plusieurs pages. 
