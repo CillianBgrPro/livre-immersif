@@ -7,5 +7,3 @@ Voici mon livre immersif réalisé en HTML, CSS et PHP.
 - J'ai utilisé des URLs avec des paramètres GET pour relier les choix.
 
 - j'ai ajouter un formulaire au début de l'histoire afin d'entrer un pseudo pour renforcer l'immersion de l'utilisateur
-
-- pour le Index.php j'ai utiliser Claude Code, pour m'aider à créer l'algorythme qui me permet de garder le pseudo saisit par le joueur sur plusieurs pages. 
